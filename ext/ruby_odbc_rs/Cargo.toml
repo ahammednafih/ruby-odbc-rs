@@ -1,0 +1,12 @@
+[package]
+name = "ruby_odbc_rs"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+magnus = { version = "0.7", features = ["rb-sys"] }
+odbc-api = "5.1.0"
+rb-sys = "0.9"
